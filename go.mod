@@ -3,12 +3,12 @@ module github.com/junaid18183/sanduk
 go 1.26.3
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/99designs/keyring v1.2.2
 	github.com/BurntSushi/toml v1.6.0
 	github.com/spf13/cobra v1.10.2
-	golang.org/x/sys v0.49.0
-	golang.org/x/term v0.47.0
+	golang.org/x/sys v0.51.0
+	golang.org/x/term v0.48.0
 )
 
 require (
